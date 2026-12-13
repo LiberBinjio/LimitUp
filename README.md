@@ -6,11 +6,11 @@
 Stock research & market review workspace for **China A-shares, Hong Kong, and U.S. markets** — on Web & Desktop.
 
 [![Open Web App](https://img.shields.io/badge/Live_Web_App-big--a88.com-eab308?style=for-the-badge&logo=googlechrome&logoColor=black)](https://big-a88.com/)
-[![Desktop Edition](https://img.shields.io/badge/Desktop-Windows_%7C_macOS-2563eb?style=for-the-badge)](https://big-a88.com/)
+[![Latest Release](https://img.shields.io/github/v/release/LiberBinjio/LimitUp?style=for-the-badge&label=Desktop_Win_%7C_macOS&color=2563eb)](https://github.com/LiberBinjio/LimitUp/releases/latest)
 [![Languages](https://img.shields.io/badge/UI-English_%7C_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-10b981?style=for-the-badge)](#中文介绍)
 [![Feedback](https://img.shields.io/github/issues/LiberBinjio/LimitUp?style=for-the-badge&label=Feedback_%26_Issues)](https://github.com/LiberBinjio/LimitUp/issues)
 
-**[Launch Web Terminal →](https://big-a88.com/)** · **[Desktop Download](https://big-a88.com/)** · **[Report an Issue](https://github.com/LiberBinjio/LimitUp/issues/new)** · **[中文介绍 ↓](#中文介绍)**
+**[Launch Web Terminal →](https://big-a88.com/)** · **[Desktop Download (Win / macOS)](https://github.com/LiberBinjio/LimitUp/releases/latest)** · **[Report an Issue](https://github.com/LiberBinjio/LimitUp/issues/new)** · **[中文介绍 ↓](#中文介绍)**
 
 <br/>
 
@@ -100,7 +100,7 @@ This repository is the official public hub for **LimitUp (涨停吧)**—housing
 
 **不只看见涨跌，更看清涨跌背后的量价、资金与席位线索。**
 
-**[立即打开网页版 (big-a88.com) →](https://big-a88.com/)** · **[获取 Windows / macOS 桌面端](https://big-a88.com/)** · **[提交建议与反馈](https://github.com/LiberBinjio/LimitUp/issues/new)**
+**[立即打开网页版 (big-a88.com) →](https://big-a88.com/)** · **[下载 Windows / macOS 桌面端](https://github.com/LiberBinjio/LimitUp/releases/latest)** · **[提交建议与反馈](https://github.com/LiberBinjio/LimitUp/issues/new)**
 
 <br/>
 
