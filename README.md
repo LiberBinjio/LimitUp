@@ -15,14 +15,10 @@ Stock research & market review workspace for **China A-shares, Hong Kong, and U.
 <br/>
 
 <a href="https://big-a88.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/3694f6ac-db1d-4e69-a46c-636ac58a368a">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/ab89c274-3c2b-418a-afe3-1b05c2f5c762">
-    <img alt="LimitUp full-screen multi-period candlestick analysis workbench with 15 timeframes and 44 technical indicator signals" src="https://github.com/user-attachments/assets/3694f6ac-db1d-4e69-a46c-636ac58a368a" width="100%">
-  </picture>
+  <img src="https://github.com/user-attachments/assets/40f77626-4ef8-4f23-89bb-3f51e399106e" alt="SSE Composite candlestick chart with volume bars and a breakdown of 44 indicator signals" width="100%">
 </a>
 
-<sub>Full-screen K-Line Workbench: up to 15 timeframes, 52 sidebar controls, and 44-indicator signal summary in Dark & Light themes.</sub>
+<sub>SSE Composite at a glance: read price and volume alongside a summary of 44 technical indicators.</sub>
 
 </div>
 
@@ -49,26 +45,26 @@ A stock jumps. The chart tells you **when**. The harder question is **what else 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>1. Start with Cross-Market Watchlists &amp; Pulse</h4>
-      <p>Follow A-shares, Hong Kong, and U.S. tickers in one place instead of chasing scattered feeds.</p>
-      <img src="https://github.com/user-attachments/assets/c1c36253-4888-4586-a1d7-2ba2a6f165e7" alt="Cross-market popularity leaderboard covering CN A-Share, HK, and US stocks" width="100%">
+      <h4>1. Spot Trending Stocks</h4>
+      <p>See which stocks are climbing the rankings across mainland China, Hong Kong and the U.S.</p>
+      <img src="https://github.com/user-attachments/assets/ca76b8a9-089b-4bd6-9363-ff30f9c9e683" alt="Global Hot Now rankings for mainland Chinese, Hong Kong and U.S. stocks" width="100%">
     </td>
     <td width="50%" valign="top">
-      <h4>2. Test Ideas with Price, Volume &amp; 44 Indicators</h4>
-      <p>Move from intraday tape to daily/weekly structure with multi-indicator signal summaries.</p>
-      <img src="https://github.com/user-attachments/assets/32f44df6-3874-4c5a-83a4-50e87ca58b2e" alt="US stock AAPL multi-period candlestick chart and 44-signal summary" width="100%">
+      <h4>2. Check Price and Volume</h4>
+      <p>Compare Apple’s price moves with trading volume, then see where 44 indicators agree or differ.</p>
+      <img src="https://github.com/user-attachments/assets/a7aab3e6-5796-4f36-bdbe-a2bf4bd7ac22" alt="Apple (AAPL) price and volume chart with a 44-indicator signal summary" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>3. Read the Surrounding Market Context</h4>
-      <p>Benchmark individual moves against major Chinese and global indices before treating noise as signal.</p>
-      <img src="https://github.com/user-attachments/assets/1537bf1c-659f-4791-9091-f6ff844c6d4b" alt="Major China and global stock indexes multi-period workbench" width="100%">
+      <h4>3. Compare Major Indexes</h4>
+      <p>Switch between the SSE Composite, Hang Seng and S&amp;P 500 to compare market trends.</p>
+      <img src="https://github.com/user-attachments/assets/53feea2d-928d-4b97-8291-efe054ff2f1d" alt="SSE Composite daily chart with tabs for the Hang Seng, S&amp;P 500 and Nasdaq" width="100%">
     </td>
     <td width="50%" valign="top">
-      <h4>4. Review A-Share Limit-Up Ladders &amp; Seat Flows</h4>
-      <p>Trace call-auction anomalies, multi-board limit-up promotions, and Dragon-Tiger institutional disclosures.</p>
-      <img src="https://github.com/user-attachments/assets/83d96621-87b0-462a-9b95-68dae1db2091" alt="A-share limit-up ladder and Dragon-Tiger institutional seat review" width="100%">
+      <h4>4. Track Limit-Up Streaks</h4>
+      <p>See which A-shares hit their daily upper limit in consecutive sessions and spot shared sectors.</p>
+      <img src="https://github.com/user-attachments/assets/93639afd-2455-4eaa-a2c9-347a4f98b1ae" alt="A-share stocks grouped by consecutive limit-up days, with times and sector tags" width="100%">
     </td>
   </tr>
 </table>
@@ -105,10 +101,10 @@ This repository is the official public hub for **LimitUp (涨停吧)**—housing
 <br/>
 
 <a href="https://big-a88.com/">
-  <img src="https://github.com/user-attachments/assets/570fe2ab-8f6f-4614-8648-fff65e3cbe49" alt="涨停吧 A股多周期K线与44项技术指标信号汇总工作台" width="100%">
+  <img src="https://github.com/user-attachments/assets/f6a6b126-942e-4844-aedc-d019cd8c129f" alt="平安银行日 K 线、成交量与 44 项指标的看多、看空、震荡和中性分布" width="100%">
 </a>
 
-<sub>A 股原生红涨绿跌视图：支持最多 15 种周期、52 项侧栏图表控件、44 项指标多空共振统计与价位预警线。</sub>
+<sub>平安银行日 K 线：成交量与 44 项指标同屏，看多、看空、震荡和中性各占多少，一目了然。</sub>
 
 </div>
 
@@ -133,26 +129,26 @@ This repository is the official public hub for **LimitUp (涨停吧)**—housing
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>1. 股基自选卡片墙（A股 · 港股 · 美股 · 基金穿透）</h4>
-      <p>自选分时走势一目了然，一键直达成本预警、分时、日K、核心公告与券商研报。</p>
-      <img src="https://github.com/user-attachments/assets/0d616acc-fa23-40ab-8e19-28a938dc7bb7" alt="A股港股美股自选卡片墙" width="100%">
+      <h4>1. 自选卡片：对比分时走势</h4>
+      <p>并排对比多只股票的分时走势，看看谁在冲高回落，谁还守在日内高点附近。</p>
+      <img src="https://github.com/user-attachments/assets/dbdeac44-b445-4539-bb22-fbf0a163995b" alt="A 股自选卡片中的分时走势、涨跌幅、日内高低价和昨收价" width="100%">
     </td>
     <td width="50%" valign="top">
-      <h4>2. 形态选股与多维技术筛选</h4>
-      <p>内置 MACD/KDJ 金叉、放量突破、均线多头排列等常用技术形态组合，全市场快速初筛。</p>
-      <img src="https://github.com/user-attachments/assets/828058c4-2a27-4c22-b558-e2f3043980f3" alt="形态选股与技术指标筛选器" width="100%">
+      <h4>2. 形态选股：筛出放量突破</h4>
+      <p>用 MACD 金叉、放量突破等条件筛选，再对照成交量和换手率缩小范围。</p>
+      <img src="https://github.com/user-attachments/assets/8e4ae314-ebe9-4dc9-ae00-e83d504e8244" alt="形态选股中的 MACD 金叉、放量突破等筛选条件与个股列表" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>3. 复盘中心：涨停连板梯队 &amp; 龙虎榜席位</h4>
-      <p>一站式归集涨停晋级梯队、龙虎榜机构与知名游资净买明细、公司公告与行业深度研报。</p>
-      <img src="https://github.com/user-attachments/assets/c3063eec-bd5e-4646-9c6a-c5e760ad1952" alt="复盘中心龙虎榜机构与游资席位明细" width="100%">
+      <h4>3. 龙虎榜：看清上榜原因</h4>
+      <p>对照上榜原因和换手率，再看龙虎榜买卖金额相差多少，是净买入还是净卖出。</p>
+      <img src="https://github.com/user-attachments/assets/f6248093-157c-4f46-85b8-def030defb29" alt="龙虎榜个股的买入额、卖出额、净买额与上榜原因" width="100%">
     </td>
     <td width="50%" valign="top">
-      <h4>4. 行业/概念主力资金流向动态回放</h4>
-      <p>对比多板块全天主力净流入轨迹，支持按时间轴倍速回放盘中资金切换节奏。</p>
-      <img src="https://github.com/user-attachments/assets/52334900-5711-4d95-87b3-6e5874ae2d12" alt="行业板块主力资金流向多日趋势与回放" width="100%">
+      <h4>4. 行业资金：比较净流入</h4>
+      <p>先按净流入额找到资金流入最多的行业，再看它的净流入率是否同样靠前。</p>
+      <img src="https://github.com/user-attachments/assets/f2e57c2c-8a8e-42fd-bc25-3a44f1c5cd3b" alt="行业资金排名中的流入额、流出额、净流入额与净流入率" width="100%">
     </td>
   </tr>
 </table>
